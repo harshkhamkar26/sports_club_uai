@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="UAI Sports Olympics Opening March">
+  <rect width="1200" height="800" fill="#0B0D12"/>
+  <line x1="80" y1="520" x2="1120" y2="520" stroke="#FF4A1C" stroke-width="8"/>
+  <line x1="80" y1="544" x2="1120" y2="544" stroke="#B8975A" stroke-width="2"/>
+  <text x="80" y="170" fill="#FF4A1C" font-family="sans-serif" font-weight="700" font-size="22" letter-spacing="6">UAI SPORTS OLYMPICS · DISTINCT IDENTITY</text>
+  <text x="80" y="295" fill="#F3EFE6" font-family="sans-serif" font-weight="700" font-size="96">OPENING MARCH</text>
+  <text x="80" y="385" fill="#B8975A" font-family="sans-serif" font-weight="700" font-size="68">EDITION 2026</text>
+  <text x="80" y="465" fill="#F3EFE6" fill-opacity="0.72" font-family="serif" font-size="28">Four Houses · Track, Court &amp; Field</text>
+  <rect x="80" y="680" width="130" height="38" fill="#FF4A1C"/>
+  <text x="102" y="705" fill="#0B0D12" font-family="sans-serif" font-weight="700" font-size="18" letter-spacing="2">SAMPLE</text>
+</svg>

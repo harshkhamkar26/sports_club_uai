@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Closing Podium Roll Call">
+  <rect width="1200" height="800" fill="#0B0D12"/>
+  <line x1="80" y1="540" x2="1120" y2="540" stroke="#B8975A" stroke-width="4"/>
+  <text x="80" y="170" fill="#FF4A1C" font-family="sans-serif" font-weight="700" font-size="22" letter-spacing="6">VIDEO ARCHIVE PLACEHOLDER · CAPTIONS READY</text>
+  <text x="80" y="295" fill="#F3EFE6" font-family="sans-serif" font-weight="700" font-size="88">CLOSING NIGHT</text>
+  <text x="80" y="385" fill="#B8975A" font-family="sans-serif" font-weight="700" font-size="88">PODIUM ROLL CALL</text>
+  <text x="80" y="465" fill="#F3EFE6" fill-opacity="0.72" font-family="serif" font-size="28">UAI Sports Olympics · 2025</text>
+  <rect x="80" y="675" width="130" height="38" fill="#FF4A1C"/>
+  <text x="102" y="700" fill="#0B0D12" font-family="sans-serif" font-weight="700" font-size="18" letter-spacing="2">SAMPLE</text>
+</svg>

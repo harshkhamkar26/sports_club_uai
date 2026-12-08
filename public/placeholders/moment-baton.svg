@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Annual Leadership Handover">
+  <rect width="1200" height="800" fill="#F3EFE6"/>
+  <rect x="48" y="48" width="1104" height="704" fill="none" stroke="#0B0D12" stroke-width="2"/>
+  <line x1="48" y1="400" x2="1152" y2="400" stroke="#FF4A1C" stroke-width="6"/>
+  <text x="88" y="160" fill="#5C6270" font-family="sans-serif" font-weight="600" font-size="22" letter-spacing="5">PAST LEADERSHIP · THE BATON</text>
+  <text x="88" y="290" fill="#0B0D12" font-family="sans-serif" font-weight="800" font-size="88">ANNUAL HANDOVER</text>
+  <text x="88" y="485" fill="#0B0D12" font-family="serif" font-size="30">2022 → 2023 → 2024 → 2025 → Current</text>
+  <rect x="88" y="655" width="130" height="38" fill="#0B0D12"/>
+  <text x="110" y="680" fill="#F3EFE6" font-family="sans-serif" font-weight="700" font-size="18" letter-spacing="2">SAMPLE</text>
+</svg>
